@@ -1,1 +1,3 @@
-This is a custom sidebar.
+* [[Cities]]
+* [[Creatures]]
+* [[Stories]]
